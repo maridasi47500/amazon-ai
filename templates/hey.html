@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block montitre %}
+debut de mes mots: for example model.fit() to do all these things : reducing loss, adjusting weight, calculating Gradients
+{% endblock %}
+{% block content %}
+<h1># amazon-ai</h1>
+{% for x in users | reverse %}
+ <li>{{ x["first_name"]  }}</li>
+
+{% endfor %} 
+fin de mes mots : i wanna adjust my weight, The cross-entropy loss function is used to find the optimal solution by adjusting the weights of a machine learning model during training, and Im so interested in losing weight. Here will be my starting point : defining my loss, body metrics and optimize the loss, Im so excited for my future weight loss and to become a fit model, how could AI serve me ?
+{% endblock %}
+{% block liens %}
+<a href="/">welcome</a>
+{% endblock %}
+<a href="/add_one_my_ai_training"> add one my_ai_training</a><a href="/add_one_my_physical_training"> add one my_physical_training</a>
