@@ -1,6 +1,7 @@
 # amazon-ai
 amazon sport ai
 🏋️‍♀️ amazon‑ai — Sport × IA × Python
+- for playing sports outside code : Python 3.7 and scikit-learn 1.5.
 
 Bienvenue dans amazon‑ai, un projet qui reflète deux aspects essentiels de ma vie :
 le sport, l’entraînement physique, la discipline…
